@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-30)
+## Unreleased (2026-12-17)
+
+<section class="breaking-changes">
+
+### BREAKING CHANGES
+
+-   [`0f8b803`](https://github.com/stdlib-js/stdlib/commit/0f8b8033638a81ea93dc14b3eba0ca5d8d8dab0c): use separate output arrays
+
+    -   To migrate, users should provide separate output arrays for storing the `sum` and number of non-NaN elements. This change was made in order to unify API design across different precisions. E.g., using a single output array for float32 was not tenable due to relatively small safe integers before precision loss.
+
+</section>
+
+<!-- /.breaking-changes -->
 
 <section class="commits">
 
@@ -12,6 +24,7 @@
 
 <details>
 
+-   [`0f8b803`](https://github.com/stdlib-js/stdlib/commit/0f8b8033638a81ea93dc14b3eba0ca5d8d8dab0c) - **refactor:** update `blas/ext/base/gnannsumpw` to use separate output arrays [(#17477)](https://github.com/stdlib-js/stdlib/pull/17477) _(by Ujjwal Verma)_
 -   [`06cfc24`](https://github.com/stdlib-js/stdlib/commit/06cfc24f6e476f83649e6e35cacfee6b1a525a66) - **bench:** refactor to use string interpolation in `blas/ext/base` [(#11377)](https://github.com/stdlib-js/stdlib/pull/11377) _(by Karan Anand)_
 
 </details>
@@ -24,9 +37,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Ujjwal Verma
 
 </section>
 
